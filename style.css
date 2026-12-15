@@ -1,0 +1,311 @@
+
+/* ========== 1. GENERAL STYLING ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f1a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ========== 2. NAVBAR ========== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #151525;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #a855f7;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c084fc;
+}
+
+/* ========== 3. HERO SECTION ========== */
+.hero {
+    min-height: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 40px;
+    background: linear-gradient(135deg, #17152c, #30134d);
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.tag {
+    display: inline-block;
+    background: #3b1c5b;
+    color: #d8b4fe;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: #c084fc;
+}
+
+.hero-desc {
+    color: #c4c4d4;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #9333ea, #ec4899);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+}
+
+/* ========== 4. HEADPHONE ANIMATION ========== */
+.hero-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9333ea, #ec4899);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 120px;
+
+    animation: bounce 2s ease-in-out infinite,
+               shine 3s ease-in-out infinite alternate;
+}
+
+/* Bounce effect */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Glowing shine effect */
+@keyframes shine {
+    from {
+        box-shadow: 0 0 20px #9333ea;
+    }
+
+    to {
+        box-shadow: 0 0 60px #ec4899,
+                    0 0 100px #9333ea;
+    }
+}
+
+/* ========== 5. FEATURES SECTION ========== */
+.features {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 45px;
+    color: #ffffff;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1c1c30;
+    padding: 35px 25px;
+    border-radius: 18px;
+    width: 280px;
+    transition: 0.3s;
+    border: 1px solid #30304a;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.15);
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #d8b4fe;
+}
+
+.card p {
+    color: #b5b5c8;
+}
+
+/* ========== 6. PRICING SECTION ========== */
+.pricing {
+    padding: 80px 10%;
+    text-align: center;
+    background: #151525;
+}
+
+.plan {
+    background: #202038;
+    padding: 35px 25px;
+    border-radius: 18px;
+    width: 280px;
+    border: 1px solid #393951;
+    transition: 0.3s;
+}
+
+.plan:hover {
+    transform: translateY(-10px);
+    border-color: #c084fc;
+}
+
+.plan h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #d8b4fe;
+}
+
+.price {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.price span {
+    font-size: 15px;
+    color: #aaaaaa;
+    font-weight: normal;
+}
+
+.plan ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.plan li {
+    padding: 10px;
+    color: #c4c4d4;
+    border-bottom: 1px solid #393951;
+}
+
+.plan .btn {
+    margin-top: 10px;
+}
+
+/* ========== 7. FOOTER ========== */
+.footer {
+    background: #0a0a13;
+    text-align: center;
+    padding: 25px;
+    color: #9999aa;
+    font-size: 14px;
+}
+
+/* ========== 8. RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        width: 220px;
+        height: 220px;
+        font-size: 85px;
+    }
+
+    .features,
+    .pricing {
+        padding: 60px 5%;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+}
+
